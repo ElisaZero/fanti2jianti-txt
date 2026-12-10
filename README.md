@@ -3,13 +3,14 @@
 一个 **Windows 桌面工具**：批量把 TXT 文件里的繁体中文转成简体。  
 左边是导入的文件列表，右边是转换后的文件名称和状态；不显示正文。
 
-> 不需要联网，不需要安装 Python，不是微信小程序。解压后双击 EXE 即可使用。
+> 不需要联网，不需要安装 Python，不是微信小程序。解压后双击 EXE 即可使用。  
+> 仓库地址：https://github.com/ElisaZero/fanti2jianti-txt
 
 ![界面截图](screenshot.png)
 
 ## 使用流程
 
-1. 解压 `繁简转换器_v1.1_win64.zip`。
+1. 从 [Releases](https://github.com/ElisaZero/fanti2jianti-txt/releases/latest) 下载 `fanti2jianti_v1.1_win64.zip` 并解压。
 2. 保持 `繁简转换器.exe` 和 `_internal` 文件夹在同一个目录，双击 `繁简转换器.exe`。
    - 首次运行若 Windows SmartScreen 提示「已保护你的电脑」，点「更多信息」→「仍要运行」即可。
 3. 添加文件：
