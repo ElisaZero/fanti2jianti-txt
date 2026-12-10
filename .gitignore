@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 本工具运行时缓存
+.cache/
+.cache_*
+*.tmp
+
+# 打包产物
+dist/
+build/
+*.spec
+*.zip
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
